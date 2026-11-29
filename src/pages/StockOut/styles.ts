@@ -1,0 +1,80 @@
+import { StyleSheet } from 'react-native';
+import { colors } from '../../global/theme';
+
+export const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: colors.background,
+  },
+  content: {
+    padding: 24,
+    paddingTop: 56,
+    paddingBottom: 40,
+  },
+  title: {
+    fontSize: 22,
+    fontWeight: 'bold',
+    color: colors.text,
+    marginBottom: 24,
+  },
+  subtitle: {
+    fontSize: 18,
+    fontWeight: 'bold',
+    color: colors.text,
+    marginTop: 32,
+    marginBottom: 12,
+  },
+  label: {
+    fontSize: 14,
+    color: colors.text,
+    marginBottom: 6,
+    fontWeight: '600',
+  },
+  select: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    backgroundColor: colors.white,
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: 8,
+    paddingHorizontal: 12,
+    paddingVertical: 12,
+  },
+  selectError: { borderColor: colors.danger },
+  selectText: { fontSize: 16, color: colors.text, flex: 1 },
+  arrow: { fontSize: 12, color: colors.text, marginLeft: 8 },
+  dropdown: {
+    backgroundColor: colors.white,
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: 8,
+    marginTop: 4,
+  },
+  option: {
+    paddingHorizontal: 12,
+    paddingVertical: 12,
+    borderBottomWidth: 1,
+    borderBottomColor: colors.border,
+  },
+  optionText: { fontSize: 15, color: colors.text },
+  error: { color: colors.danger, fontSize: 12, marginTop: 4 },
+  spacer: { height: 16 },
+  empty: {
+    textAlign: 'center',
+    color: colors.text,
+    padding: 12,
+  },
+  historyItem: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    backgroundColor: colors.white,
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: 8,
+    padding: 12,
+    marginBottom: 8,
+  },
+  historyName: { fontSize: 15, color: colors.text, flex: 1 },
+  historyAmount: { fontSize: 15, fontWeight: 'bold', color: colors.danger },
+});
