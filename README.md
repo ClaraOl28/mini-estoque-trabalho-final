@@ -22,24 +22,24 @@ Tecnologias
 
 Estrutura do projeto
 
-- 'src/components': componentes reutilizáveis
-- 'src/context': ProductContext (estado global dos produtos)
-- `src/global`: tema (cores)
-- `src/pages`: Login, Register, StockList e StockOut
-- `src/routes`: Stack (Login para as abas) e Bottom Tabs
+- src/components: componentes reutilizáveis
+- src/context: ProductContext (estado global dos produtos)
+- src/global: tema (cores)
+- src/pages: Login, Register, StockList e StockOut
+- src/routes: Stack (Login para as abas) e Bottom Tabs
 
-Cada página e componente tem seu próprio arquivo `styles.ts`, separado do `.tsx`.
+Cada página e componente tem seu próprio arquivo styles.ts, separado do .tsx.
 
  Como executar
 
-1. Instale as dependências com o comando `npm install`
-2. Inicie o projeto com o comando `npx expo start`
-3. Escaneie o QR code com o app Expo Go, ou use `npx expo start --web` para abrir no navegador
+1. Instale as dependências com o comando npm install
+2. Inicie o projeto com o comando npx expo start
+3. Escaneie o QR code com o app Expo Go, ou use npx expo start --web para abrir no navegador
 
  Login de teste
 
-- E-mail: admin@estoque.com
-- Senha: 123456
+- E-mail: clara@estoque.com
+- Senha: estoque2026
 
 ## Autoria
 
