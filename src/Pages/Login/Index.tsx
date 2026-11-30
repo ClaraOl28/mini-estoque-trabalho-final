@@ -30,7 +30,7 @@ export default function Login() {
 
     setTimeout(() => {
       setLoading(false);
-      if (email.trim().toLowerCase() === 'clara@estoque.com' && senha === 'estoque2026') {
+      if (email.trim().toLowerCase() === 'admin@estoque.com' && senha === '123456') {
         navigation.replace('BottomRoutes');
       } else {
         setErro('E-mail ou senha inválidos.');
