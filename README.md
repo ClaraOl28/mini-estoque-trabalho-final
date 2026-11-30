@@ -38,9 +38,9 @@ Cada página e componente tem seu próprio arquivo styles.ts, separado do .tsx.
 
  Login de teste
 
-- E-mail: clara@estoque.com
-- Senha: estoque2026
+- E-mail: admin@estoque.com
+- Senha: 123456
 
-## Autoria
+ Autoria
 
 Desenvolvido por: Ana Clara Oliveira 
